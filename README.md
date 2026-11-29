@@ -44,6 +44,7 @@ Below are my repositories automatically grouped by language and updated daily.
 
 | Project | Description | ⭐ Stars | Updated |
 |---------|-------------|----------|---------|
+| [puzzlecreator-template-unity](https://github.com/taifunchick/puzzlecreator-template-unity) | No description | 1 | 2026-11-28 |
 | [RandomProject](https://github.com/taifunchick/RandomProject) | No description | 0 | 2026-11-01 |
 | [MechanicsGossipHarbor](https://github.com/taifunchick/MechanicsGossipHarbor) | No description | 0 | 2026-08-11 |
 | [FootGoalAI](https://github.com/taifunchick/FootGoalAI) | No description | 0 | 2026-08-03 |
@@ -57,7 +58,6 @@ Below are my repositories automatically grouped by language and updated daily.
 | [clicker-game-unity](https://github.com/taifunchick/clicker-game-unity) | No description | 0 | 2026-05-14 |
 | [cyberbird-game-unity](https://github.com/taifunchick/cyberbird-game-unity) | No description | 0 | 2026-05-11 |
 | [ragefront-game-unity](https://github.com/taifunchick/ragefront-game-unity) | No description | 0 | 2026-05-11 |
-| [puzzlecreator-template-unity](https://github.com/taifunchick/puzzlecreator-template-unity) | No description | 0 | 2026-05-11 |
 | [dither-shader-unity](https://github.com/taifunchick/dither-shader-unity) | No description | 0 | 2026-05-11 |
 | [optimization-dots-unity](https://github.com/taifunchick/optimization-dots-unity) | No description | 0 | 2026-05-11 |
 | [editortools-unity](https://github.com/taifunchick/editortools-unity) | No description | 0 | 2026-05-11 |
@@ -119,5 +119,5 @@ Below are my repositories automatically grouped by language and updated daily.
 
 ---
 
-*📅 Automatically updated: 2026-11-28 05:25:52*  
+*📅 Automatically updated: 2026-11-29 04:29:18*  
 *📊 Data fetched directly from GitHub API*
